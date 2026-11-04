@@ -4,7 +4,7 @@
     <loc>https://skarol.dev/contact</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://skarol.dev/experience</loc>
@@ -52,7 +52,7 @@
     <loc>https://skarol.dev/formation</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://skarol.dev/formation/beng</loc>
@@ -70,7 +70,7 @@
     <loc>https://skarol.dev/posts</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://skarol.dev/posts/getting-your-app-ready-for-iphone-duo</loc>
@@ -83,6 +83,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://skarol.dev/posts/simulator-audio-crackle</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://skarol.dev/posts/where-did-my-disk-go</loc>
@@ -100,7 +106,7 @@
     <loc>https://skarol.dev/skills</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-04</lastmod>
   </url>
   <url>
     <loc>https://skarol.dev/skills/ai</loc>
